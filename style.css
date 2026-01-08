@@ -1,0 +1,64 @@
+/* ============================= */
+/* 🔧 SOCIAL BAR FIX */
+/* ============================= */
+
+#ad-social-bar{
+  position:fixed;
+  top:40%;
+  right:0;
+  z-index:9999;
+  display:flex;
+  flex-direction:column;
+  font-family:Arial, sans-serif;
+}
+
+/* Remove gaps / white lines */
+#ad-social-bar *{
+  margin:0 !important;
+  padding:0;
+  box-sizing:border-box;
+  border:none !important;
+  outline:none !important;
+}
+
+/* Label */
+.social-label{
+  background:#ff5722;
+  color:#fff;
+  padding:8px 12px;
+  border-radius:6px 0 0 6px;
+  font-size:13px;
+  text-align:center;
+  font-weight:bold;
+  margin-bottom:4px;
+}
+
+/* Buttons */
+.social-btn{
+  display:block;
+  text-decoration:none !important;
+  background:#1f6efb;
+  margin:4px 0;
+  padding:10px 12px;
+  border-radius:6px 0 0 6px;
+  font-size:13px;
+  text-align:center;
+  font-weight:bold;
+  color:#fff !important;
+}
+
+/* Green button */
+.social-btn.green{
+  background:#2ecc71;
+}
+
+/* Ad Box */
+.social-ad{
+  margin:4px 0;
+  background:#ffffff;
+  border-radius:6px 0 0 6px;
+  padding:6px;
+  text-align:center;
+  box-shadow:0 2px 4px rgba(0,0,0,0.15);
+  border:none;
+}

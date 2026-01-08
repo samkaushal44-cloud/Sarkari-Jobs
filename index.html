@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sarkari Jobs</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin:0;
+      font-family:Arial, sans-serif;
+      background:#f3f5f7;
+    }
+
+    header {
+      background:#1f6efb;
+      color:#fff;
+      text-align:center;
+      padding:20px 10px;
+    }
+    header h1 { margin:0; font-size:26px; }
+    header p { margin:5px 0 0; font-size:14px; }
+
+    .container {
+      padding:10px;
+      max-width:1100px;
+      margin:auto;
+    }
+
+    .search-box { margin:10px 0; }
+    .search-box input {
+      width:100%;
+      padding:10px;
+      border-radius:6px;
+      border:1px solid #ccc;
+      font-size:16px;
+    }
+
+    .job-grid {
+      display:grid;
+      grid-template-columns:repeat(2,1fr);
+      gap:10px;
+      margin-top:10px;
+    }
+
+    .job-card {
+      background:#fff;
+      border-radius:10px;
+      padding:12px;
+      box-shadow:0 2px 6px rgba(0,0,0,0.1);
+      display:flex;
+      flex-direction:column;
+      justify-content:space-between;
+      position:relative;
+    }
+
+    .job-title {
+      font-size:15px;
+      font-weight:bold;
+      color:#111;
+      margin-bottom:6px;
+    }
+
+    .job-meta {
+      font-size:13px;
+      color:#555;
+      margin-bottom:10px;
+    }
+
+    .btn {
+      text-align:center;
+      background:#1f6efb;
+      color:white;
+      padding:8px;
+      border-radius:6px;
+      text-decoration:none;
+      font-size:14px;
+      cursor:pointer;
+      border:none;
+    }
+    .btn:hover { background:#1555c9; }
+
+    .ad-box {
+      grid-column:span 2;
+      background:#fff;
+      padding:10px;
+      border-radius:10px;
+      text-align:center;
+      box-shadow:0 2px 6px rgba(0,0,0,0.1);
+      margin:6px 0;
+    }
+
+    footer {
+      text-align:center;
+      font-size:13px;
+      padding:10px;
+      color:#555;
+    }
+
+    /* ============================= */
+    /* 🔧 SOCIAL BAR FIX */
+    /* ============================= */
+
+    #ad-social-bar{
+      position:fixed;
+      top:40%;
+      right:0;
+      z-index:9999;
+      display:flex;
+      flex-direction:column;
+      font-family:Arial, sans-serif;
+    }
+
+    #ad-social-bar *{
+      margin:0 !important;
+      padding:0;
+      box-sizing:border-box;
+      border:none !important;
+      outline:none !important;
+    }
+
+    .social-label{
+      background:#ff5722;
+      color:#fff;
+      padding:8px 12px;
+      border-radius:6px 0 0 6px;
+      font-size:13px;
+      text-align:center;
+      font-weight:bold;
+      margin-bottom:4px;
+    }
+
+    .social-btn{
+      display:block;
+      text-decoration:none !important;
+      background:#1f6efb;
+      margin:4px 0;
+      padding:10px 12px;
+      border-radius:6px 0 0 6px;
+      font-size:13px;
+      text-align:center;
+      font-weight:bold;
+      color:#fff !important;
+    }
+
+    .social-btn.green{
+      background:#2ecc71;
+    }
+
+    .social-ad{
+      margin:4px 0;
+      background:#ffffff;
+      border-radius:6px 0 0 6px;
+      padding:6px;
+      text-align:center;
+      box-shadow:0 2px 4px rgba(0,0,0,0.15);
+      border:none;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Sarkari Jobs</h1>
+  <p>Latest Government Jobs, Results & Admit Cards</p>
+</header>
+
+<div class="container">
+
+  <div class="search-box">
+    <input type="text" id="searchInput" placeholder="Search jobs...">
+  </div>
+
+  <!-- 🔴 TOP BANNER -->
+  <div class="ad-box">
+    <script>
+      atOptions = {
+        'key' : 'c6954fc507f5339f81300b996e608cda',
+        'format' : 'iframe',
+        'height' : 50,
+        'width' : 320,
+        'params' : {}
+      };
+    </script>
+    <script src="https://www.highperformanceformat.com/c6954fc507f5339f81300b996e608cda/invoke.js"></script>
+  </div>
+
+  <!-- 🔵 JOB LIST -->
+  <div id="jobList" class="job-grid">
+    <p>Loading jobs...</p>
+  </div>
+
+</div>
+
+<footer>
+  © 2026 Sarkari Jobs | All Rights Reserved
+</footer>
+
+<!-- ============================= -->
+<!-- 🔴 STICKY BOTTOM BANNER -->
+<!-- ============================= -->
+<div id="sticky-ad" style="
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: #ffffff;
+  z-index: 9999;
+  text-align: center;
+  box-shadow: 0 -2px 6px rgba(0,0,0,0.15);
+">
+
+  <!-- Close Button -->
+  <div style="text-align:right; padding:2px 8px;">
+    <button onclick="document.getElementById('sticky-ad').style.display='none'"
+      style="background:#ff3b3b;color:#fff;border:none;border-radius:3px;padding:2px 6px;font-size:12px;cursor:pointer;">
+      ✕
+    </button>
+  </div>
+
+  <!-- Sticky Banner Ad -->
+  <script>
+    atOptions = {
+      'key' : 'e981eb58a677939de5510c1b48bbcc8a',
+      'format' : 'iframe',
+      'height' : 300,
+      'width' : 160,
+      'params' : {}
+    };
+  </script>
+  <script src="https://www.highperformanceformat.com/e981eb58a677939de5510c1b48bbcc8a/invoke.js"></script>
+
+</div>
+
+<!-- ============================= -->
+<!-- 🔴 SOCIAL BAR -->
+<!-- ============================= -->
+<div id="ad-social-bar">
+
+  <div class="social-label">🔥 Job Offers</div>
+
+  <a href="https://www.effectivegatecpm.com/eeg49z2vit?key=7f6552fcca809679f59bb1bfcbbe9268"
+     target="_blank"
+     class="social-btn">
+     📢 Apply Now
+  </a>
+
+  <a href="https://www.effectivegatecpm.com/eeg49z2vit?key=7f6552fcca809679f59bb1bfcbbe9268"
+     target="_blank"
+     class="social-btn green">
+     💼 Open
+  </a>
+
+  <div class="social-ad">
+    <script src="https://pl28377573.effectivegatecpm.com/97/54/9e/97549e5c6119dab6549e7c2fe8c38593.js"></script>
+  </div>
+
+</div>
+
+<!-- ============================= -->
+<!-- 🔧 MAIN SCRIPT -->
+<!-- ============================= -->
+<script>
+  const API_URL = "https://sarkari-jobs-api-scby.onrender.com/api/jobs";
+
+  const jobList = document.getElementById("jobList");
+  const searchInput = document.getElementById("searchInput");
+  let allJobs = [];
+
+  async function fetchJobs() {
+    try {
+      const res = await fetch(API_URL);
+      const data = await res.json();
+      allJobs = data;
+      renderJobs(allJobs);
+    } catch (err) {
+      jobList.innerHTML = "<p>Failed to load jobs.</p>";
+      console.error(err);
+    }
+  }
+
+  function renderJobs(jobs) {
+    jobList.innerHTML = "";
+
+    jobs.forEach((job, index) => {
+      const card = document.createElement("div");
+      card.className = "job-card";
+
+      card.innerHTML = `
+        <div>
+          <div class="job-title">${job.title || "Sarkari Job"}</div>
+          <div class="job-meta">Sarkari Job | ${job.date || ""}</div>
+        </div>
+        <button class="btn">View Details</button>
+      `;
+
+      const btn = card.querySelector(".btn");
+      const clickKey = "job_clicked_" + index;
+
+      btn.addEventListener("click", () => {
+        if (!localStorage.getItem(clickKey)) {
+          localStorage.setItem(clickKey, "1");
+          window.open(
+            "https://www.effectivegatecpm.com/eeg49z2vit?key=7f6552fcca809679f59bb1bfcbbe9268",
+            "_blank"
+          );
+          return;
+        }
+
+        if (job.link) {
+          window.open(job.link, "_blank");
+        } else {
+          alert("Job link not available");
+        }
+      });
+
+      jobList.appendChild(card);
+    });
+  }
+
+  searchInput.addEventListener("input", function () {
+    const value = this.value.toLowerCase();
+    const filtered = allJobs.filter(job =>
+      (job.title || "").toLowerCase().includes(value)
+    );
+    renderJobs(filtered);
+  });
+
+  fetchJobs();
+</script>
+
+</body>
+</html>

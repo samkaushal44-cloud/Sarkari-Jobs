@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Job Details - Sarkari Jobs</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <h1 id="jobTitle">Job Details</h1>
+  <p>Official Government Job Information</p>
+</header>
+
+<main class="container">
+  <div class="job-card">
+    <h3 id="title"></h3>
+    <p class="job-meta" id="meta"></p>
+
+    <p>
+      This is an official government job notification.  
+      Click below to read full details and apply on the official website.
+    </p>
+
+    <a id="applyBtn" href="#" target="_blank" class="btn">Apply / View Official Notice</a>
+  </div>
+</main>
+
+<footer>
+  © 2026 Sarkari Jobs
+</footer>
+
+<script>
+const params = new URLSearchParams(window.location.search);
+const title = params.get("title");
+const url = params.get("url");
+
+document.getElementById("title").innerText = title || "Job Title";
+document.getElementById("jobTitle").innerText = title || "Job Details";
+document.getElementById("applyBtn").href = url || "#";
+document.getElementById("meta").innerText = "Category: Sarkari Job | Source: Official Website";
+</script>
+
+</body>
+</html>
